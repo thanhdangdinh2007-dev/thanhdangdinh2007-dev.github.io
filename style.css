@@ -1,0 +1,151 @@
+/* Phủ toàn bộ giao diện */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e3e9f7;
+    color: #222222;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 25% 30%, #fde2ee, transparent 50%),
+        radial-gradient(circle at 75% 20%, #f8c8dc, transparent 50%),
+        radial-gradient(circle at 50% 80%, #f1e4fa, transparent 50%),
+        #fff7fb;
+}
+
+/* Thẻ h1 căn giữa */
+h1 {
+
+    font-family: "Arial Rounded MT Bold", "Segoe UI", Arial, sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #96cff2;
+    margin-bottom: 18px;
+}
+
+/* Thẻ p căn lề hai bên 10% */
+p {
+    margin-left: 10%;
+    margin-right: 10%;
+    line-height: 1.8;
+    text-align: justify;
+}
+img {
+    border-radius: 12px;
+    width: 200;
+    display: inline-block;
+    margin: 20px auto;
+}
+/* Link */
+a {
+    display: inline-block;
+    text-decoration: underline;
+    color: #3559c7;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+a:hover {
+    color: #d65a9a;
+}
+/*menu chính*/
+.menu {
+    position: relative;
+    display: inline-block;
+    margin: 16px;
+    font-family: inherit;
+}
+/* chữ Menu */
+.menu > span {
+    cursor: pointer;
+    font-weight: 600;
+    color: #3559c7;
+    padding: 8px 14px;
+    border: 2px solid #9fb0e3;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+/* khối sổ xuống */
+.menu-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 260px;
+    background-color: #f1f4ff;
+    border: 2px solid #9fb0e3;
+    border-radius: 12px;
+    margin-top: 6px;
+    z-index: 10;
+}
+
+/* link trong menu */
+.menu-content a {
+    display: block;
+    padding: 10px 14px;
+    text-decoration: none;
+    color: #3559c7;
+    font-size: 15px;
+}
+
+.menu-content a:hover {
+    background-color: #f7c6dc;
+    color: #222;
+}
+
+/* hover thì sổ xuống */
+.menu:hover .menu-content {
+    display: block;
+}
+table {
+    border-collapse: collapse;
+    border: 2px solid #8ca1f3;
+    
+}
+
+/* Bảng ngoài (có border trong HTML) */
+table[border] {
+    background-color: #ffffff;
+    border: 3px solid #6f88d9;
+    border-radius: 16px;
+}
+
+/* Bảng lồng bên trong */
+table table {
+    background-color: #f1f4ff;
+    border: 2px solid #a3b4ee;
+    border-radius: 12px;   
+    
+}
+
+/* Ô bảng */
+td {
+     border: 1.5px solid #8cbff3;
+    padding: 18px;
+    text-align: center;
+    color: #3559c7;
+   
+
+}
+th {
+     border: 1.5px solid #8cbff3;
+    font-family: "Arial Rounded MT Bold", "Segoe UI", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #599bc4;
+    margin-bottom: 18px;
+}
+p {
+    color: #1d374d;                    /* Màu chữ xanh dương pastel sáng */
+    margin-left: 5%;                  /* Lề trái 5% */
+    margin-right: 5%;                 /* Lề phải 5% */
+    font-family: "Segoe UI", Arial, sans-serif;  /* Font nhẹ nhàng, bay bổng */
+    font-size: 18px;                  /* Cỡ chữ 18px */
+    font-weight: 300;                 /* Độ đậm nhẹ để tăng cảm giác airy */
+    line-height: 1.6;                 /* Khoảng cách dòng thoải mái */
+}
